@@ -4,7 +4,7 @@ I am an MCA graduate from Techno Main Salt Lake (Class of 2026). I have hands-on
 
 *   🔭 I am passionate about building secure enterprise solutions and AI-driven applications.
 *   🌱 My core stack includes **Java, Spring Boot, React.js, MySQL, and Python**.
-*   📫 How to reach me: [LinkedIn](https://linkedin.com/in/sayan-dey0423/) | [Email](mailto:Sdey31545@gmail.com)
+*   📫 How to reach me: [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sayan-dey0423/) | [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Sdey31545@gmail.com)
 *   ⚡ Fun fact: When I'm not writing code, you can usually find me perfecting a rich Mughlai recipe, cheering on RCB during cricket season, or unwinding with Anupam Roy's poetry..
 
 ### Philosophy & Traits
@@ -18,7 +18,7 @@ I am an MCA graduate from Techno Main Salt Lake (Class of 2026). I have hands-on
 
 ### 🌐 Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sayan-dey0423/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DeySayanDey/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sayan95492)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Sdey31545@gmail.com)
 
 ### 💻 Tech Stack
